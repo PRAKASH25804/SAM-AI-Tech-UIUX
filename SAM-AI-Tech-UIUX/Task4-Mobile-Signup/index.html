@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Mobile Authenticator | Responsive Auth Flow</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background animations -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Desktop Workspace Frame -->
+    <div class="desktop-wrapper">
+        <header class="desktop-header">
+            <div class="header-logo">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <span>AURA MOBILE AUTH</span>
+            </div>
+            <button id="theme-toggle" class="theme-toggle-btn glass-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon moon-icon"></i>
+                <i class="fa-solid fa-sun sun-icon"></i>
+            </button>
+        </header>
+
+        <!-- Smartphone Mockup -->
+        <div class="phone-mockup">
+            <div class="phone-speaker"></div>
+            <div class="phone-screen">
+                
+                <!-- SCREEN 1: LOGIN -->
+                <div id="screen-login" class="auth-screen active">
+                    <div class="brand-header">
+                        <div class="app-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h2>Welcome Back</h2>
+                        <p>Sign in to secure your account</p>
+                    </div>
+
+                    <form id="form-login" class="auth-form" novalidate>
+                        <div class="input-field">
+                            <label for="login-email">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" id="login-email" placeholder="name@domain.com" required>
+                            </div>
+                            <span class="error-message">Please enter a valid email.</span>
+                        </div>
+
+                        <div class="input-field">
+                            <label for="login-password">Password</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" id="login-password" placeholder="••••••••" required>
+                                <button type="button" class="pwd-toggle"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <span class="error-message">Password must be at least 6 characters.</span>
+                        </div>
+
+                        <div class="forgot-pwd-row">
+                            <button type="button" class="link-btn" id="go-forgot">Forgot Password?</button>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Sign In</button>
+                    </form>
+
+                    <div class="auth-footer">
+                        <p>Don't have an account? <button class="link-btn highlight" id="go-signup">Sign Up</button></p>
+                    </div>
+                </div>
+
+                <!-- SCREEN 2: SIGNUP -->
+                <div id="screen-signup" class="auth-screen">
+                    <div class="brand-header">
+                        <h2>Create Account</h2>
+                        <p>Join Aura Secure and start building</p>
+                    </div>
+
+                    <form id="form-signup" class="auth-form" novalidate>
+                        <div class="input-field">
+                            <label for="signup-username">Username</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-user"></i>
+                                <input type="text" id="signup-username" placeholder="johndoe" required>
+                            </div>
+                            <span class="error-message">Username must be at least 3 letters.</span>
+                        </div>
+
+                        <div class="input-field">
+                            <label for="signup-email">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" id="signup-email" placeholder="name@domain.com" required>
+                            </div>
+                            <span class="error-message">Please enter a valid email address.</span>
+                        </div>
+
+                        <div class="input-field">
+                            <label for="signup-password">Password</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" id="signup-password" placeholder="••••••••" required>
+                                <button type="button" class="pwd-toggle"><i class="fa-regular fa-eye"></i></button>
+                            </div>
+                            <!-- Strength Indicator -->
+                            <div class="strength-meter">
+                                <div class="strength-bar" id="strength-bar"></div>
+                                <span class="strength-text" id="strength-text">Password Strength</span>
+                            </div>
+                        </div>
+
+                        <div class="input-field">
+                            <label for="signup-confirm-password">Confirm Password</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" id="signup-confirm-password" placeholder="••••••••" required>
+                            </div>
+                            <span class="error-message">Passwords do not match.</span>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Register</button>
+                    </form>
+
+                    <div class="auth-footer">
+                        <p>Already have an account? <button class="link-btn highlight" id="go-login">Log In</button></p>
+                    </div>
+                </div>
+
+                <!-- SCREEN 3: FORGOT PASSWORD -->
+                <div id="screen-forgot" class="auth-screen">
+                    <div class="brand-header">
+                        <div class="back-nav-btn" id="forgot-back-btn"><i class="fa-solid fa-chevron-left"></i></div>
+                        <h2>Reset Password</h2>
+                        <p>Enter email to receive security verification code</p>
+                    </div>
+
+                    <form id="form-forgot" class="auth-form" novalidate>
+                        <div class="input-field">
+                            <label for="forgot-email">Recovery Email</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" id="forgot-email" placeholder="name@domain.com" required>
+                            </div>
+                            <span class="error-message">Please enter a registered email address.</span>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Reset Code</button>
+                    </form>
+                </div>
+
+                <!-- SCREEN 4: OTP VERIFICATION -->
+                <div id="screen-otp" class="auth-screen">
+                    <div class="brand-header">
+                        <div class="back-nav-btn" id="otp-back-btn"><i class="fa-solid fa-chevron-left"></i></div>
+                        <h2>Verify Code</h2>
+                        <p>Enter the 4-digit code sent to your email.</p>
+                    </div>
+
+                    <form id="form-otp" class="auth-form" novalidate>
+                        <div class="otp-inputs-row">
+                            <input type="text" class="otp-box" maxlength="1" required pattern="[0-9]">
+                            <input type="text" class="otp-box" maxlength="1" required pattern="[0-9]">
+                            <input type="text" class="otp-box" maxlength="1" required pattern="[0-9]">
+                            <input type="text" class="otp-box" maxlength="1" required pattern="[0-9]">
+                        </div>
+                        <span class="error-message centered" id="otp-error">Incorrect OTP. Try "1234".</span>
+
+                        <div class="otp-timer">
+                            Resend code in <span id="timer-count">30</span>s
+                        </div>
+                        <button type="button" class="link-btn centered" id="resend-otp-btn" disabled>Resend Code</button>
+
+                        <button type="submit" class="submit-btn" style="margin-top: 1.5rem;">Verify Account</button>
+                    </form>
+                </div>
+
+                <!-- SCREEN 5: PROFILE DASHBOARD -->
+                <div id="screen-profile" class="auth-screen">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                        <h2 id="profile-name-display">John Doe</h2>
+                        <span class="profile-badge"><i class="fa-solid fa-circle-check"></i> Account Verified</span>
+                    </div>
+
+                    <div class="profile-details-list">
+                        <div class="profile-detail-item">
+                            <span>Email</span>
+                            <strong id="profile-email-display">john@aura.io</strong>
+                        </div>
+                        <div class="profile-detail-item">
+                            <span>Security Status</span>
+                            <strong style="color: #10b981;">2FA Active</strong>
+                        </div>
+                        <div class="profile-detail-item">
+                            <span>Registration Date</span>
+                            <strong>May 2026</strong>
+                        </div>
+                    </div>
+
+                    <button class="submit-btn logout-btn" id="logout-btn">
+                        <i class="fa-solid fa-right-from-bracket"></i> Sign Out
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <footer class="desktop-footer">
+            <p>Interactive Mobile Showcase Portal &copy; 2026 Aura Sec. Test OTP is "1234".</p>
+        </footer>
+    </div>
+
+    <!-- Alert toast notification -->
+    <div id="toast" class="toast-message">OTP Sent successfully!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

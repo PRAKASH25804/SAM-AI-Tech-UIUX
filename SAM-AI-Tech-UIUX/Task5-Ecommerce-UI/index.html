@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON GEAR | Next-Gen E-Commerce Studio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background glows -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="container">
+        <!-- Navigation Header -->
+        <nav class="navbar glass-panel animate-fade-in">
+            <div class="nav-logo" id="logo-home">
+                <i class="fa-solid fa-microchip logo-icon"></i>
+                <div class="logo-text">
+                    <h1>NEON GEAR</h1>
+                    <span>Premium Tech Store</span>
+                </div>
+            </div>
+            
+            <!-- Live Search Bar -->
+            <div class="search-container">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search gear, headphones, wearables...">
+            </div>
+
+            <!-- Nav Tabs -->
+            <div class="nav-tabs">
+                <button class="tab-link active" data-tab="home">Home</button>
+                <button class="tab-link" data-tab="products">Products</button>
+                <button class="tab-link" data-tab="cart">
+                    <i class="fa-solid fa-cart-shopping"></i> Cart
+                    <span class="cart-badge">0</span>
+                </button>
+            </div>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn glass-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- MAIN TABS CONTAINER -->
+        <main class="tab-content">
+            
+            <!-- 1. HOMEPAGE TAB -->
+            <section id="tab-home" class="tab-pane active">
+                <div class="hero-card glass-panel animate-fade-in">
+                    <div class="hero-info">
+                        <span class="discount-badge">LIMITED RELEASE</span>
+                        <h2>Aura Pro ANC Headphones</h2>
+                        <p>Experience true spatial audio with hybrid active noise cancellation, sub-millisecond lag, and a stunning glowing glass chassis. The future of premium audio has arrived.</p>
+                        <div class="hero-actions-row">
+                            <span class="hero-price">$299.00</span>
+                            <button class="primary-btn go-shop-btn">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <img src="ecommerce_hero.png" alt="Aura Pro Headphones" class="hero-product-img">
+                        <div class="glow-shadow"></div>
+                    </div>
+                </div>
+
+                <!-- Features Row -->
+                <div class="store-features">
+                    <div class="feature-card glass-panel">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <h3>Free Global Delivery</h3>
+                        <p>Complimentary express shipping on all orders over $150.</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h3>2-Year Warranty</h3>
+                        <p>Hardware security and key repair guarantee on all devices.</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        <h3>30-Day Returns</h3>
+                        <p>Zero questions asked. Return anytime for full refund.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. PRODUCTS TAB -->
+            <section id="tab-products" class="tab-pane">
+                <div class="products-header">
+                    <h2>Premium Catalogue</h2>
+                    <!-- Category Pills -->
+                    <div class="category-filters">
+                        <button class="filter-pill active" data-filter="all">All Items</button>
+                        <button class="filter-pill" data-filter="audio">Audio</button>
+                        <button class="filter-pill" data-filter="wearables">Wearables</button>
+                        <button class="filter-pill" data-filter="accessories">Accessories</button>
+                    </div>
+                </div>
+
+                <!-- Product Cards Grid -->
+                <div class="product-grid" id="product-grid">
+                    <!-- Item 1: Audio -->
+                    <div class="product-card glass-panel" data-category="audio">
+                        <div class="prod-img-placeholder audio-grad">🎧</div>
+                        <div class="prod-info">
+                            <div class="prod-tags">
+                                <span class="prod-tag">Audio</span>
+                                <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                            </div>
+                            <h3>Aura Pro Headphones</h3>
+                            <p class="prod-desc">Active noise cancellation, premium build, 40-hour battery, smart ambient controls.</p>
+                            <div class="prod-price-row">
+                                <span class="price">$299.00</span>
+                                <button class="add-cart-btn" data-id="e1" data-name="Aura Pro Headphones" data-price="299.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Wearables -->
+                    <div class="product-card glass-panel" data-category="wearables">
+                        <div class="prod-img-placeholder wearables-grad">⌚</div>
+                        <div class="prod-info">
+                            <div class="prod-tags">
+                                <span class="prod-tag">Wearable</span>
+                                <span class="rating"><i class="fa-solid fa-star"></i> 4.7</span>
+                            </div>
+                            <h3>Chronos Smartwatch</h3>
+                            <p class="prod-desc">AMOLED display, biometric health tracking, ECG monitors, water-resistant up to 50m.</p>
+                            <div class="prod-price-row">
+                                <span class="price">$199.00</span>
+                                <button class="add-cart-btn" data-id="e2" data-name="Chronos Smartwatch" data-price="199.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Wearables -->
+                    <div class="product-card glass-panel" data-category="wearables">
+                        <div class="prod-img-placeholder wearables-grad">🕶️</div>
+                        <div class="prod-info">
+                            <div class="prod-tags">
+                                <span class="prod-tag">Wearable</span>
+                                <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                            </div>
+                            <h3>Horizon VR Glass</h3>
+                            <p class="prod-desc">True 4K stereoscopic screens, ultra-lightweight glass frame, spatial tracking sensors.</p>
+                            <div class="prod-price-row">
+                                <span class="price">$399.00</span>
+                                <button class="add-cart-btn" data-id="e3" data-name="Horizon VR Glass" data-price="399.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Audio -->
+                    <div class="product-card glass-panel" data-category="audio">
+                        <div class="prod-img-placeholder audio-grad">🎵</div>
+                        <div class="prod-info">
+                            <div class="prod-tags">
+                                <span class="prod-tag">Audio</span>
+                                <span class="rating"><i class="fa-solid fa-star"></i> 4.6</span>
+                            </div>
+                            <h3>Pulse Wireless Earbuds</h3>
+                            <p class="prod-desc">Ultra-small ergonomics, touch gesture control panels, fast wireless charging box.</p>
+                            <div class="prod-price-row">
+                                <span class="price">$129.00</span>
+                                <button class="add-cart-btn" data-id="e4" data-name="Pulse Wireless Earbuds" data-price="129.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Accessories -->
+                    <div class="product-card glass-panel" data-category="accessories">
+                        <div class="prod-img-placeholder accessories-grad">🔋</div>
+                        <div class="prod-info">
+                            <div class="prod-tags">
+                                <span class="prod-tag">Accessory</span>
+                                <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+                            </div>
+                            <h3>Solar Powerbank</h3>
+                            <p class="prod-desc">20,000mAh capacity, backup solar battery grids, USB-C power delivery ports.</p>
+                            <div class="prod-price-row">
+                                <span class="price">$49.00</span>
+                                <button class="add-cart-btn" data-id="e5" data-name="Solar Powerbank" data-price="49.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6: Accessories -->
+                    <div class="product-card glass-panel" data-category="accessories">
+                        <div class="prod-img-placeholder accessories-grad">⌨️</div>
+                        <div class="prod-info">
+                            <div class="prod-tags">
+                                <span class="prod-tag">Accessory</span>
+                                <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                            </div>
+                            <h3>Obsidian Keyboard</h3>
+                            <p class="prod-desc">Premium mechanical keystrokes, RGB glow backlights, solid aluminum chassis structure.</p>
+                            <div class="prod-price-row">
+                                <span class="price">$159.00</span>
+                                <button class="add-cart-btn" data-id="e6" data-name="Obsidian Keyboard" data-price="159.00">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. CART TAB -->
+            <section id="tab-cart" class="tab-pane">
+                <div class="cart-layout-grid">
+                    <!-- Left: Cart Items list -->
+                    <div class="cart-details-pane glass-panel">
+                        <h2>Shopping Cart</h2>
+                        <div class="cart-items-wrapper" id="cart-items-wrapper">
+                            <!-- Populated dynamically -->
+                            <div class="empty-cart-message">
+                                <i class="fa-solid fa-cart-flatbed-suitcases"></i>
+                                <p>Your shopping basket is empty. Browse products to add items.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Pricing Panel -->
+                    <div class="cart-totals-pane glass-panel">
+                        <h3>Order Summary</h3>
+                        <div class="totals-row">
+                            <span>Subtotal</span>
+                            <span id="summary-subtotal">$0.00</span>
+                        </div>
+                        <div class="totals-row">
+                            <span>Shipping Cost</span>
+                            <span id="summary-shipping">$0.00</span>
+                        </div>
+                        <div class="totals-row">
+                            <span>Sales Tax (8%)</span>
+                            <span id="summary-tax">$0.00</span>
+                        </div>
+                        <div class="totals-row grand-total">
+                            <span>Total Amount</span>
+                            <span id="summary-total">$0.00</span>
+                        </div>
+                        <button id="go-checkout-btn" class="checkout-submit-btn" disabled>Proceed to Checkout</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. CHECKOUT TAB -->
+            <section id="tab-checkout" class="tab-pane">
+                <div class="checkout-layout-grid">
+                    <!-- Billing Form Details -->
+                    <div class="checkout-details-form glass-panel">
+                        <h3>Shipping & Billing Address</h3>
+                        <form id="form-billing" class="checkout-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bill-name">Full Name</label>
+                                    <input type="text" id="bill-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bill-email">Email Address</label>
+                                    <input type="email" id="bill-email" placeholder="john@domain.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="bill-address">Shipping Address</label>
+                                <input type="text" id="bill-address" placeholder="100 Pine Street, San Francisco, CA" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bill-zip">ZIP / Postal Code</label>
+                                    <input type="text" id="bill-zip" placeholder="94111" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bill-country">Country</label>
+                                    <input type="text" id="bill-country" placeholder="United States" required>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Payment & Card Visualizer -->
+                    <div class="checkout-payment-pane glass-panel">
+                        <h3>Payment Details</h3>
+                        
+                        <!-- 3D CARD DISPLAY PREVIEW -->
+                        <div class="credit-card-chassis" id="credit-card">
+                            <!-- Card Face (Front) -->
+                            <div class="card-face card-front">
+                                <div class="card-chip"></div>
+                                <div class="card-logo"><i class="fa-brands fa-cc-visa"></i></div>
+                                <div class="card-number-display" id="card-num-disp">•••• •••• •••• ••••</div>
+                                <div class="card-footer-row">
+                                    <div class="card-holder-display">
+                                        <span>CARDHOLDER</span>
+                                        <div id="card-name-disp">YOUR NAME</div>
+                                    </div>
+                                    <div class="card-expiry-display">
+                                        <span>EXPIRES</span>
+                                        <div id="card-exp-disp">MM/YY</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card Face (Back) -->
+                            <div class="card-face card-back">
+                                <div class="card-magnetic-strip"></div>
+                                <div class="card-signature-box">
+                                    <span>CVV</span>
+                                    <div id="card-cvv-disp">•••</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card Inputs -->
+                        <form id="form-payment" class="payment-form" novalidate>
+                            <div class="form-group">
+                                <label for="card-number">Card Number</label>
+                                <input type="text" id="card-number" placeholder="4000 1234 5678 9010" maxlength="19" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="card-name">Cardholder Name</label>
+                                <input type="text" id="card-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="card-expiry">Expiry Date</label>
+                                    <input type="text" id="card-expiry" placeholder="12/28" maxlength="5" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="card-cvv">CVV Code</label>
+                                    <input type="password" id="card-cvv" placeholder="123" maxlength="3" required>
+                                </div>
+                            </div>
+                        </form>
+
+                        <button id="final-checkout-btn" class="checkout-submit-btn">Authorize Payment & Place Order</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal-overlay">
+        <div class="modal-content glass-panel animate-scale-up">
+            <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Payment Successful!</h2>
+            <p>Your order has been recorded. We will email your receipt and tracking codes shortly.</p>
+            <div class="order-summary-card">
+                <strong>Order #NG-92847</strong>
+                <span id="modal-order-total">$0.00</span>
+            </div>
+            <button id="close-modal-btn" class="primary-btn">Continue Shopping</button>
+        </div>
+    </div>
+
+    <footer class="footer-bottom">
+        <p>&copy; 2026 NEON GEAR Inc. All rights reserved. Technology showcases.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

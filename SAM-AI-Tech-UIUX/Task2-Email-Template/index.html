@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Email Template Builder | Antigravity Design</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background glows -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header glass-panel animate-fade-in">
+            <div class="logo">
+                <i class="fa-solid fa-paper-plane logo-icon"></i>
+                <div class="logo-text">
+                    <h1>AURA MAIL</h1>
+                    <span>Responsive Campaign Studio</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle-btn glass-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Builder Workspace -->
+        <div class="workspace-grid">
+            <!-- Sidebar Customizer -->
+            <aside class="sidebar glass-panel animate-fade-in">
+                <div class="section-title">
+                    <i class="fa-solid fa-sliders"></i>
+                    <h2>Design Settings</h2>
+                </div>
+
+                <div class="control-group">
+                    <label for="input-logo">Company Logo Name</label>
+                    <input type="text" id="input-logo" value="AURA TECH">
+                </div>
+
+                <div class="control-group">
+                    <label for="input-welcome">Welcome Message Header</label>
+                    <input type="text" id="input-welcome" value="Welcome to the Future of Cloud Workspaces">
+                </div>
+
+                <div class="control-group">
+                    <label for="input-body">Email Body Paragraph</label>
+                    <textarea id="input-body" rows="4">We are thrilled to welcome you to Aura Tech. Experience seamless integrations, sub-millisecond cloud database latency, and a state-of-the-art glassmorphic collaborative design system built directly inside your browser workspace.</textarea>
+                </div>
+
+                <div class="control-group">
+                    <label for="input-cta-text">CTA Button Text</label>
+                    <input type="text" id="input-cta-text" value="Launch Dashboard">
+                </div>
+
+                <div class="control-group">
+                    <label>Color Theme Accent</label>
+                    <div class="color-presets">
+                        <button class="color-dot active" data-color="violet" style="background: #a78bfa;"></button>
+                        <button class="color-dot" data-color="teal" style="background: #06b6d4;"></button>
+                        <button class="color-dot" data-color="sunset" style="background: #f97316;"></button>
+                        <button class="color-dot" data-color="emerald" style="background: #10b981;"></button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <label>Viewport Switcher</label>
+                    <div class="toggle-buttons">
+                        <button id="view-desktop" class="view-toggle-btn active">
+                            <i class="fa-solid fa-desktop"></i> Desktop
+                        </button>
+                        <button id="view-mobile" class="view-toggle-btn">
+                            <i class="fa-solid fa-mobile-screen-button"></i> Mobile
+                        </button>
+                    </div>
+                </div>
+
+                <button id="export-html-btn" class="action-btn">
+                    <i class="fa-solid fa-code"></i> Copy Email HTML
+                </button>
+            </aside>
+
+            <!-- Preview Panel -->
+            <main class="preview-area animate-fade-in">
+                <div class="preview-header glass-panel">
+                    <div class="window-controls">
+                        <span class="control-dot dot-red"></span>
+                        <span class="control-dot dot-yellow"></span>
+                        <span class="control-dot dot-green"></span>
+                    </div>
+                    <div class="preview-title">preview_layout.html</div>
+                    <div class="preview-dimension" id="dimension-label">Desktop View (100%)</div>
+                </div>
+
+                <!-- Template Frame Wrapper -->
+                <div id="email-preview-chassis" class="desktop-view">
+                    <!-- Standard Email Template Container -->
+                    <div class="email-container" id="email-template-root">
+                        <!-- Header -->
+                        <table class="email-header-table" width="100%" cellpadding="0" cellspacing="0">
+                            <tr>
+                                <td class="email-header-cell">
+                                    <div class="email-logo" id="preview-logo">AURA TECH</div>
+                                    <div class="email-subheader">Official Newsletter</div>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <!-- Banner Section -->
+                        <div class="email-banner-container">
+                            <img src="email_banner.png" alt="Aura Banner" class="email-banner-img">
+                        </div>
+
+                        <!-- Body Section -->
+                        <div class="email-body-content">
+                            <h2 class="email-welcome-title" id="preview-welcome">Welcome to the Future of Cloud Workspaces</h2>
+                            <p class="email-paragraph" id="preview-body">We are thrilled to welcome you to Aura Tech. Experience seamless integrations, sub-millisecond cloud database latency, and a state-of-the-art glassmorphic collaborative design system built directly inside your browser workspace.</p>
+                            
+                            <!-- Features 3-Column Grid -->
+                            <div class="email-features-grid">
+                                <div class="email-feature-card">
+                                    <div class="email-feature-icon icon-accent">
+                                        <i class="fa-solid fa-bolt"></i>
+                                    </div>
+                                    <h3>Instant Sync</h3>
+                                    <p>Synchronize workflows instantly across multi-cloud clusters globally.</p>
+                                </div>
+                                <div class="email-feature-card">
+                                    <div class="email-feature-icon icon-accent">
+                                        <i class="fa-solid fa-shield-halved"></i>
+                                    </div>
+                                    <h3>Total Security</h3>
+                                    <p>Hardware-level secure key management and double encryption.</p>
+                                </div>
+                                <div class="email-feature-card">
+                                    <div class="email-feature-icon icon-accent">
+                                        <i class="fa-solid fa-chart-line"></i>
+                                    </div>
+                                    <h3>AI Analytics</h3>
+                                    <p>Get predictive workspace recommendations and smart logs.</p>
+                                </div>
+                            </div>
+
+                            <!-- CTA Button -->
+                            <div class="email-cta-container">
+                                <a href="#" class="email-cta-button accent-bg" id="preview-cta">Launch Dashboard</a>
+                            </div>
+                        </div>
+
+                        <!-- Footer -->
+                        <table class="email-footer-table" width="100%" cellpadding="0" cellspacing="0">
+                            <tr>
+                                <td class="email-footer-cell">
+                                    <div class="social-links">
+                                        <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                                        <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                                        <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                                        <a href="#" class="social-icon"><i class="fa-solid fa-globe"></i></a>
+                                    </div>
+                                    <p class="email-footer-contact">
+                                        Aura Technologies Inc., 100 Pine Street, San Francisco, CA 94111<br>
+                                        Support: <a href="mailto:support@auratech.io">support@auratech.io</a> | Tel: +1 (800) 555-AURA
+                                    </p>
+                                    <p class="email-footer-unsubscribe">
+                                        You are receiving this email because you registered on our website.<br>
+                                        <a href="#">Unsubscribe from mailing list</a> | <a href="#">Update Preferences</a>
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <footer class="footer">
+            <p>Designed and crafted with <i class="fa-solid fa-heart accent-color"></i> for premium email experience development.</p>
+        </footer>
+    </div>
+
+    <!-- Export Success Toast -->
+    <div id="toast" class="toast-message">HTML Copied to Clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphic Button Library | Antigravity Design</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background glow elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header glass-panel animate-fade-in">
+            <div class="logo">
+                <i class="fa-solid fa-wand-magic-sparkles logo-icon"></i>
+                <div class="logo-text">
+                    <h1>AURA</h1>
+                    <span>Button System v1.0</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle-btn glass-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Intro Section -->
+            <section class="intro glass-panel animate-fade-in">
+                <h2>Modern Glassmorphic Buttons</h2>
+                <p>A professional button system featuring glassmorphism, dynamic gradients, soft shadows, hover transitions, and customized click ripple animations. Optimized for ultra-premium dark & light interfaces.</p>
+            </section>
+
+            <!-- Showcase Section -->
+            <section class="showcase-section glass-panel">
+                <div class="section-header">
+                    <i class="fa-solid fa-table-cells"></i>
+                    <h2>State Matrix</h2>
+                </div>
+                <div class="matrix-container">
+                    <div class="matrix-header-row">
+                        <div class="matrix-header-cell">Button Type</div>
+                        <div class="matrix-header-cell">Normal (Interactive)</div>
+                        <div class="matrix-header-cell">Hover (Forced)</div>
+                        <div class="matrix-header-cell">Pressed (Forced)</div>
+                        <div class="matrix-header-cell">Disabled</div>
+                    </div>
+
+                    <!-- Row 1: Login -->
+                    <div class="matrix-row">
+                        <div class="matrix-label-cell">
+                            <strong>Login</strong>
+                            <span>Border-glow, sleek style</span>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-login btn-ripple">Login</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-login btn-hover">Login</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-login btn-active">Login</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-login" disabled>Login</button>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Sign Up -->
+                    <div class="matrix-row">
+                        <div class="matrix-label-cell">
+                            <strong>Sign Up</strong>
+                            <span>Gradient mesh, accent glow</span>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-signup btn-ripple">Sign Up</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-signup btn-hover">Sign Up</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-signup btn-active">Sign Up</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-signup" disabled>Sign Up</button>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Buy Now -->
+                    <div class="matrix-row">
+                        <div class="matrix-label-cell">
+                            <strong>Buy Now</strong>
+                            <span>Vibrant gold glow, high CTA</span>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-buynow btn-ripple">Buy Now</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-buynow btn-hover">Buy Now</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-buynow btn-active">Buy Now</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-buynow" disabled>Buy Now</button>
+                        </div>
+                    </div>
+
+                    <!-- Row 4: Submit -->
+                    <div class="matrix-row">
+                        <div class="matrix-label-cell">
+                            <strong>Submit</strong>
+                            <span>Deep teal, loading ready</span>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-submit btn-ripple">Submit</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-submit btn-hover">Submit</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-submit btn-active">Submit</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-submit" disabled>Submit</button>
+                        </div>
+                    </div>
+
+                    <!-- Row 5: Cancel -->
+                    <div class="matrix-row">
+                        <div class="matrix-label-cell">
+                            <strong>Cancel</strong>
+                            <span>Warm crimson haze blur</span>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-cancel btn-ripple">Cancel</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-cancel btn-hover">Cancel</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-cancel btn-active">Cancel</button>
+                        </div>
+                        <div class="matrix-button-cell">
+                            <button class="btn btn-cancel" disabled>Cancel</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Playground Section -->
+            <section class="playground-section glass-panel">
+                <div class="section-header">
+                    <i class="fa-solid fa-sliders"></i>
+                    <h2>Interactive Playground</h2>
+                </div>
+                <div class="playground-layout">
+                    <!-- Controls Panel -->
+                    <div class="control-panel">
+                        <div class="control-group">
+                            <label for="btn-selector">Button Preset</label>
+                            <div class="select-wrapper">
+                                <select id="btn-selector">
+                                    <option value="btn-login" selected>Login</option>
+                                    <option value="btn-signup">Sign Up</option>
+                                    <option value="btn-buynow">Buy Now</option>
+                                    <option value="btn-submit">Submit</option>
+                                    <option value="btn-cancel">Cancel</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="btn-text">Button Text</label>
+                            <input type="text" id="btn-text" value="Login" placeholder="Enter button label...">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="btn-radius">Border Radius (<span id="radius-value">12px</span>)</label>
+                            <input type="range" id="btn-radius" min="0" max="30" value="12">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="btn-blur">Glass Blur (<span id="blur-value">16px</span>)</label>
+                            <input type="range" id="btn-blur" min="0" max="30" value="16">
+                        </div>
+
+                        <div class="control-group toggle-group">
+                            <label for="btn-ripple-toggle">Enable Click Ripple</label>
+                            <label class="switch">
+                                <input type="checkbox" id="btn-ripple-toggle" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="control-group toggle-group">
+                            <label for="btn-disabled-toggle">Disabled State</label>
+                            <label class="switch">
+                                <input type="checkbox" id="btn-disabled-toggle">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Sandbox Viewport -->
+                    <div class="sandbox-pane">
+                        <div class="sandbox-preview">
+                            <button id="sandbox-btn" class="btn btn-login btn-ripple">Login</button>
+                        </div>
+                        <div class="code-container">
+                            <div class="code-header">
+                                <span>Code Snippet</span>
+                                <button id="copy-code-btn" class="glass-btn small-btn">
+                                    <i class="fa-regular fa-copy"></i> Copy
+                                </button>
+                            </div>
+                            <pre><code id="code-output">&lt;button class="btn btn-login"&gt;Login&lt;/button&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Designed and crafted with <i class="fa-solid fa-heart accent-color"></i> for premium frontend design showcases.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VÉLOUR | Luxury Dining & Gourmet Menu</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Navigation Header -->
+    <nav class="navbar glass-panel">
+        <div class="nav-logo">
+            <span class="logo-accent">V</span>ÉLOUR
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#combos">Offers</a></li>
+            <li><a href="#menu-section">Menu</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-toggle-btn glass-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon moon-icon"></i>
+                <i class="fa-solid fa-sun sun-icon"></i>
+            </button>
+            <button id="cart-toggle-btn" class="cart-btn glass-btn">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content animate-slide-in-left">
+                <span class="hero-badge"><i class="fa-solid fa-star"></i> Michelin Starred Gourmet</span>
+                <h1>Crafting culinary <br><span class="highlight-text">masterpieces</span></h1>
+                <p>Indulge in a premium gastronomic experience where classic heritage meets modern culinary innovation. Every plate is curated with passion, precision, and the finest local ingredients.</p>
+                <div class="hero-buttons">
+                    <a href="#menu-section" class="primary-btn">Explore Menu</a>
+                    <a href="#combos" class="secondary-btn glass-btn">Special Offers</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper animate-fade-in">
+                <div class="circle-underlay"></div>
+                <img src="restaurant_hero.png" alt="Gourmet Plating" class="hero-image">
+                
+                <!-- Floating glass card -->
+                <div class="floating-glass-badge badge-top">
+                    <i class="fa-solid fa-award"></i>
+                    <div>
+                        <strong>Chef's Signature</strong>
+                        <span>Plating of the Day</span>
+                    </div>
+                </div>
+                <div class="floating-glass-badge badge-bottom">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <strong>Reserve Table</strong>
+                        <span>Available Tonight</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Combo Offers Section -->
+        <section id="combos" class="combos-section">
+            <div class="section-title">
+                <h2>Special Combos</h2>
+                <p>Taste the best pairings curated by our master chef at promotional rates.</p>
+            </div>
+            <div class="combos-grid">
+                <!-- Combo 1 -->
+                <div class="combo-card glass-panel">
+                    <div class="combo-tag">Best Value</div>
+                    <h3>Duo Classique</h3>
+                    <p class="combo-desc">The ultimate comfort meal: Truffle Mushroom Burger + Hibiscus Rose Spritz.</p>
+                    <div class="combo-items">
+                        <span><i class="fa-solid fa-check"></i> Truffle Mushroom Burger</span>
+                        <span><i class="fa-solid fa-check"></i> Hibiscus Rose Spritz</span>
+                    </div>
+                    <div class="combo-price-row">
+                        <div class="prices">
+                            <span class="old-price">$38.00</span>
+                            <span class="new-price">$29.00</span>
+                        </div>
+                        <button class="add-combo-btn" data-combo="duo">Claim Offer</button>
+                    </div>
+                </div>
+
+                <!-- Combo 2 -->
+                <div class="combo-card glass-panel">
+                    <div class="combo-tag">Gourmet Feast</div>
+                    <h3>Napoli Fest</h3>
+                    <p class="combo-desc">A perfect Italian pairing: Margherita Supreme + Lobster Carbonara + Drinks.</p>
+                    <div class="combo-items">
+                        <span><i class="fa-solid fa-check"></i> Margherita Supreme</span>
+                        <span><i class="fa-solid fa-check"></i> Lobster Carbonara</span>
+                        <span><i class="fa-solid fa-check"></i> Smoked Rosemary Drink</span>
+                    </div>
+                    <div class="combo-price-row">
+                        <div class="prices">
+                            <span class="old-price">$72.00</span>
+                            <span class="new-price">$55.00</span>
+                        </div>
+                        <button class="add-combo-btn" data-combo="napoli">Claim Offer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu-section" class="menu-section">
+            <div class="section-title">
+                <h2>Our Menu</h2>
+                <p>Select from our fine list of pizzas, burgers, pastas, and custom mixology drinks.</p>
+            </div>
+
+            <!-- Filter Categories -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="pizza">Pizza</button>
+                <button class="filter-btn" data-category="burger">Burger</button>
+                <button class="filter-btn" data-category="pasta">Pasta</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <!-- Menu Cards Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Item 1: Pizza -->
+                <div class="menu-card glass-panel" data-category="pizza">
+                    <div class="card-image-placeholder pizza-grad">🍕</div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Margherita Supreme</h3>
+                            <span class="price">$22.00</span>
+                        </div>
+                        <p class="desc">Aged mozzarella, heirloom pomodoro, fresh organic basil leaves, cold-pressed virgin olive oil drizzle.</p>
+                        <div class="card-footer-row">
+                            <span class="tag">Chef Special</span>
+                            <button class="add-to-cart-btn" data-id="p1" data-name="Margherita Supreme" data-price="22.00">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2: Burger -->
+                <div class="menu-card glass-panel" data-category="burger">
+                    <div class="card-image-placeholder burger-grad">🍔</div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Truffle Mushroom Burger</h3>
+                            <span class="price">$26.00</span>
+                        </div>
+                        <p class="desc">Double wagyu beef patties, glazed wild chanterelles, black truffle aioli, melted gruyère on toasted brioche.</p>
+                        <div class="card-footer-row">
+                            <span class="tag">Popular</span>
+                            <button class="add-to-cart-btn" data-id="b1" data-name="Truffle Mushroom Burger" data-price="26.00">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3: Pasta -->
+                <div class="menu-card glass-panel" data-category="pasta">
+                    <div class="card-image-placeholder pasta-grad">🍝</div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Pesto Cavatappi</h3>
+                            <span class="price">$24.00</span>
+                        </div>
+                        <p class="desc">Spiral cavatappi tossed in house basil-walnut pesto, roasted pine nuts, semi-dried tomatoes, and pecorino.</p>
+                        <div class="card-footer-row">
+                            <span class="tag">Vegetarian</span>
+                            <button class="add-to-cart-btn" data-id="pa1" data-name="Pesto Cavatappi" data-price="24.00">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4: Drinks -->
+                <div class="menu-card glass-panel" data-category="drinks">
+                    <div class="card-image-placeholder drinks-grad">🍹</div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Hibiscus Spritz</h3>
+                            <span class="price">$12.00</span>
+                        </div>
+                        <p class="desc">House-infused hibiscus tea, local elderflower liqueur, club soda, prosecco float, and fresh mint.</p>
+                        <div class="card-footer-row">
+                            <span class="tag">Refreshing</span>
+                            <button class="add-to-cart-btn" data-id="d1" data-name="Hibiscus Spritz" data-price="12.00">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5: Pizza -->
+                <div class="menu-card glass-panel" data-category="pizza">
+                    <div class="card-image-placeholder pizza-grad">🍕</div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Prosciutto & Fig</h3>
+                            <span class="price">$25.00</span>
+                        </div>
+                        <p class="desc">Shaved San Daniele prosciutto, organic black mission figs, wild arugula, gorgonzola crumble, balsamic reduction.</p>
+                        <div class="card-footer-row">
+                            <span class="tag">Gourmet</span>
+                            <button class="add-to-cart-btn" data-id="p2" data-name="Prosciutto & Fig Pizza" data-price="25.00">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6: Burger -->
+                <div class="menu-card glass-panel" data-category="burger">
+                    <div class="card-image-placeholder burger-grad">🍔</div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Aged Wagyu Burger</h3>
+                            <span class="price">$28.00</span>
+                        </div>
+                        <p class="desc">28-day dry aged Wagyu patty, maple caramelized onions, sharp cheddar, smoked bone marrow butter.</p>
+                        <div class="card-footer-row">
+                            <span class="tag">Premium</span>
+                            <button class="add-to-cart-btn" data-id="b2" data-name="Aged Wagyu Burger" data-price="28.00">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7: Pasta -->
+                <div class="menu-card glass-panel" data-category="pasta">
+                    <div class="card-image-placeholder pasta-grad">🍝</div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Lobster Carbonara</h3>
+                            <span class="price">$34.00</span>
+                        </div>
+                        <p class="desc">Fresh egg fettuccine, butter-poached Maine lobster claw, crispy guanciale, farm egg yolk, pecorino romano.</p>
+                        <div class="card-footer-row">
+                            <span class="tag">Signature</span>
+                            <button class="add-to-cart-btn" data-id="pa2" data-name="Lobster Carbonara" data-price="34.00">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8: Drinks -->
+                <div class="menu-card glass-panel" data-category="drinks">
+                    <div class="card-image-placeholder drinks-grad">🥃</div>
+                    <div class="card-details">
+                        <div class="card-header-row">
+                            <h3>Rosemary Old Fashioned</h3>
+                            <span class="price">$14.00</span>
+                        </div>
+                        <p class="desc">Smoked Kentucky bourbon, angostura bitters, organic maple syrup, charred rosemary sprig, orange peel.</p>
+                        <div class="card-footer-row">
+                            <span class="tag">Smoky</span>
+                            <button class="add-to-cart-btn" data-id="d2" data-name="Rosemary Old Fashioned" data-price="14.00">Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Slide Out Cart Drawer -->
+    <div id="cart-backdrop" class="cart-backdrop"></div>
+    <aside id="cart-drawer" class="cart-drawer glass-panel">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button id="cart-close-btn" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items-container" id="cart-items-container">
+            <!-- Items populated by JS -->
+            <div class="empty-cart-message">
+                <i class="fa-solid fa-utensils"></i>
+                <p>Your dining bag is currently empty.</p>
+            </div>
+        </div>
+        <div class="cart-summary">
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="summary-line discount" id="discount-row" style="display: none;">
+                <span>Combo Discount</span>
+                <span id="cart-discount">-$0.00</span>
+            </div>
+            <div class="summary-line">
+                <span>Sales Tax (8%)</span>
+                <span id="cart-tax">$0.00</span>
+            </div>
+            <div class="summary-line total">
+                <span>Total Amount</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button id="checkout-btn" class="checkout-btn" disabled>Place Dine-in Order</button>
+        </div>
+    </aside>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal-overlay">
+        <div class="modal-content glass-panel animate-scale-up">
+            <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Order Placed Successfully!</h2>
+            <p>Your dishes are being prepared with maximum care. Our server will serve them shortly.</p>
+            <div class="order-summary-card">
+                <strong>Table #12</strong>
+                <span id="modal-order-total">$0.00</span>
+            </div>
+            <button id="close-modal-btn" class="primary-btn">Perfect</button>
+        </div>
+    </div>
+
+    <footer class="footer-bottom">
+        <p>&copy; 2026 VÉLOUR Dining Group. Crafted with elegance.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
